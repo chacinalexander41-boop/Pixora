@@ -85,7 +85,7 @@
 }
 .welcome-eyebrow > span:first-child { color: #66e4e6; }
 .welcome-eyebrow-line { width: 34px; height: 1px; background: linear-gradient(90deg, #66e4e6, #a874ff); }
-.welcome-copy h1 {
+.welcome-copy h2 {
   max-width: 760px;
   margin: 0;
   font-family: "Manrope", Inter, ui-sans-serif, system-ui, sans-serif;
@@ -95,7 +95,7 @@
   line-height: .99;
   overflow-wrap: anywhere;
 }
-.welcome-copy h1 > span {
+.welcome-copy h2 > span {
   display: block;
   background: linear-gradient(100deg, #c59aff 8%, #a874ff 43%, #66e4e6 98%);
   background-clip: text;
@@ -226,7 +226,7 @@ body.welcome-active { overflow: hidden; }
   .welcome-screen { padding: 28px; }
   .welcome-frame { min-height: calc(100dvh - 56px); }
   .welcome-content { grid-template-columns: minmax(0, 1.1fr) minmax(190px, .75fr); gap: 20px; }
-  .welcome-copy h1 { font-size: clamp(3rem, 8vw, 4.8rem); }
+  .welcome-copy h2 { font-size: clamp(3rem, 8vw, 4.8rem); }
   .welcome-art { width: 100%; }
 }
 @media (max-width: 600px) {
@@ -235,7 +235,7 @@ body.welcome-active { overflow: hidden; }
   .welcome-header { align-items: flex-start; }
   .welcome-edition { gap: 6px; font-size: .53rem; }
   .welcome-content { grid-template-columns: minmax(0, 1fr); gap: 22px; padding: 48px 0 38px; }
-  .welcome-copy h1 { max-width: 500px; font-size: clamp(3rem, 12.5vw, 4.4rem); }
+  .welcome-copy h2 { max-width: 500px; font-size: clamp(3rem, 12.5vw, 4.4rem); }
   .welcome-description { max-width: 430px; margin-top: 18px; font-size: .9rem; }
   .welcome-services { gap: 7px; margin-top: 18px; }
   .welcome-services li { padding: 6px 8px; font-size: .63rem; }
@@ -250,7 +250,7 @@ body.welcome-active { overflow: hidden; }
   .welcome-edition { max-width: 140px; flex-wrap: wrap; justify-content: flex-end; }
   .welcome-content { padding: 32px 0 28px; }
   .welcome-eyebrow { margin-bottom: 18px; }
-  .welcome-copy h1 { font-size: clamp(2.35rem, 11vw, 2.65rem); }
+  .welcome-copy h2 { font-size: clamp(2.35rem, 11vw, 2.65rem); }
   .welcome-description { margin-top: 14px; }
   .welcome-services { margin-top: 14px; }
   .welcome-actions { margin-top: 18px; }
