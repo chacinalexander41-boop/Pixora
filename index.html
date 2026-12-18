@@ -10,10 +10,61 @@
   <meta property="og:type" content="website">
   <title>PIXORA — Digital Studio</title>
   <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="welcome.css">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="welcome.js" defer></script>
+  <noscript><style>.welcome-screen { display: none !important; }</style></noscript>
 </head>
 <body>
+  <section class="welcome-screen" id="welcome-screen" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+    <div class="welcome-backdrop" aria-hidden="true"></div>
+    <div class="welcome-frame">
+      <header class="welcome-header">
+        <a class="welcome-wordmark" href="#inicio" tabindex="-1" aria-label="PIXORA — Digital Studio">PIX<span>O</span>RA<span class="welcome-period">.</span></a>
+        <span class="welcome-edition"><span class="welcome-live-dot"></span> DIGITAL STUDIO <span>·</span> EST. 2025</span>
+      </header>
+
+      <div class="welcome-content">
+        <div class="welcome-copy">
+          <p class="welcome-eyebrow"><span>01</span> <span class="welcome-eyebrow-line"></span> IDEAS INTO IMPACT</p>
+          <h1 id="welcome-title">Tus ideas merecen convertirse en <span>algo extraordinario.</span></h1>
+          <p class="welcome-description">Creamos experiencias digitales y piezas visuales que hacen que tu marca se sienta imposible de ignorar.</p>
+          <ul class="welcome-services" aria-label="Servicios PIXORA">
+            <li>Desarrollo web</li>
+            <li>Diseño gráfico</li>
+            <li>Identidad visual</li>
+            <li>Logotipos</li>
+            <li>Catálogos digitales</li>
+          </ul>
+          <div class="welcome-actions">
+            <a class="welcome-primary" href="#inicio" data-welcome-enter>
+              <span>DESCUBRIR PIXORA</span><span class="welcome-arrow" aria-hidden="true">↗</span>
+            </a>
+            <button class="welcome-skip" type="button" data-welcome-skip>Omitir intro <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+
+        <div class="welcome-art" aria-hidden="true">
+          <div class="welcome-art-grid"></div>
+          <div class="welcome-art-ring welcome-ring-one"></div>
+          <div class="welcome-art-ring welcome-ring-two"></div>
+          <div class="welcome-art-ring welcome-ring-three"></div>
+          <div class="welcome-art-orb"></div>
+          <span class="welcome-art-cross welcome-cross-one">+</span>
+          <span class="welcome-art-cross welcome-cross-two">+</span>
+          <span class="welcome-art-label welcome-label-top">PX—01 / CREATE</span>
+          <span class="welcome-art-label welcome-label-bottom">IMAGINE WHAT'S NEXT</span>
+        </div>
+      </div>
+
+      <footer class="welcome-footer">
+        <span>PIXORA® <span class="welcome-footer-muted">— CREATIVIDAD CON DIRECCIÓN</span></span>
+        <span class="welcome-footer-muted">DISEÑO · ESTRATEGIA · DESARROLLO</span>
+      </footer>
+    </div>
+  </section>
+
   <div class="page-glow" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container header-inner">
@@ -124,6 +175,27 @@
           </article>
         </div>
         <p class="project-disclaimer" data-i="projectDisclaimer">PIEZAS CONCEPTUALES · NO REPRESENTAN ENCARGOS NI CLIENTES REALES</p>
+      </div>
+    </section>
+
+    <section class="offer-section" id="cotizacion">
+      <div class="container">
+        <div class="offer-panel">
+          <div class="offer-main">
+            <p class="eyebrow"><span class="status-dot"></span><span data-i="offerEyebrow">INVERSIÓN TRANSPARENTE</span></p>
+            <h2 data-i="offerTitle">Calidad creativa,<br><span class="muted-heading">precio a tu medida.</span></h2>
+            <p class="offer-description" data-i="offerDescription">Precios accesibles, ajustados y proporcionales al alcance y la complejidad de cada proyecto.</p>
+            <a class="button button-primary offer-cta" href="#contacto"><span data-i="offerCta">Solicitar una cotización</span><span aria-hidden="true">↗</span></a>
+            <p class="offer-footnote" data-i="offerFootnote">Sin pagos automáticos ni sorpresas.</p>
+          </div>
+          <aside class="offer-terms" aria-label="Detalles de cotización" data-i-aria="offerTermsLabel">
+            <div class="offer-card-heading"><span class="offer-card-dot"></span><span data-i="offerCardLabel">PROPUESTA A TU MEDIDA</span><span class="offer-card-code">PX / QUOTE</span></div>
+            <h3 data-i="offerIncludedTitle">Todos los servicios tienen un costo.</h3>
+            <p data-i="offerQuoteNotice">Antes de comenzar, recibirás una cotización clara y personalizada. Solo iniciamos el trabajo cuando apruebes la propuesta.</p>
+            <div class="offer-card-rule"></div>
+            <span class="offer-card-note"><span aria-hidden="true">↗</span><span data-i="offerNoCommit">Cotizar no te compromete a contratar.</span></span>
+          </aside>
+        </div>
       </div>
     </section>
 

@@ -263,6 +263,67 @@ button, a, select { -webkit-tap-highlight-color: transparent; }
 .project-arrow { color: var(--cyan); }
 .project-disclaimer { margin: 31px 0 0; color: #767181; font-family: var(--mono); font-size: .57rem; letter-spacing: .1em; }
 
+.offer-section { padding: 28px 0 48px; }
+.offer-panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 78px);
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 58px);
+  border: 1px solid rgba(168,116,255,.28);
+  background:
+    radial-gradient(ellipse at 2% 5%, rgba(139,83,205,.17), transparent 44%),
+    linear-gradient(120deg, #15101f 0%, #10101a 56%, #0e171c 100%);
+  box-shadow: 0 26px 90px rgba(0,0,0,.2);
+}
+.offer-panel::before {
+  position: absolute;
+  top: -110px;
+  right: -80px;
+  width: 310px;
+  height: 310px;
+  border: 1px solid rgba(102,228,230,.1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 28px rgba(102,228,230,.025), 0 0 0 58px rgba(168,116,255,.025);
+  content: "";
+  pointer-events: none;
+}
+.offer-main, .offer-terms { position: relative; z-index: 1; }
+.offer-main h2 {
+  margin: 21px 0 14px;
+  font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+  font-weight: 600;
+  letter-spacing: -.07em;
+  line-height: 1.04;
+}
+.offer-description { max-width: 470px; margin: 0; color: var(--muted); font-size: .91rem; }
+.offer-cta { margin-top: 25px; }
+.offer-footnote { margin: 12px 0 0; color: #858091; font-size: .67rem; }
+.offer-terms {
+  padding: clamp(22px, 3vw, 34px);
+  border: 1px solid rgba(102,228,230,.2);
+  background: rgba(8,7,13,.58);
+  box-shadow: inset 0 0 38px rgba(102,228,230,.025);
+}
+.offer-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #c8c2d0;
+  font-family: var(--mono);
+  font-size: .6rem;
+  letter-spacing: .1em;
+}
+.offer-card-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 10px rgba(102,228,230,.65); }
+.offer-card-code { margin-left: auto; color: #797385; }
+.offer-terms h3 { margin: 30px 0 10px; font-size: clamp(1.25rem, 2.2vw, 1.7rem); font-weight: 600; letter-spacing: -.045em; line-height: 1.2; }
+.offer-terms p { margin: 0; color: var(--muted); font-size: .82rem; }
+.offer-card-rule { height: 1px; margin: 23px 0 15px; background: linear-gradient(90deg, rgba(102,228,230,.4), rgba(168,116,255,.08)); }
+.offer-card-note { display: flex; align-items: center; gap: 8px; color: #d3c4ef; font-size: .7rem; }
+.offer-card-note > span:first-child { color: var(--cyan); }
+
 .process-list { border-top: 1px solid var(--line); }
 .process-step {
   display: grid;
@@ -319,6 +380,8 @@ button, a, select { -webkit-tap-highlight-color: transparent; }
   .project-grid { grid-template-columns: repeat(2, 1fr); }
   .project-large { grid-column: span 2; }
   .project-large .project-visual { min-height: 350px; }
+  .offer-panel { grid-template-columns: 1fr; gap: 30px; }
+  .offer-main h2 { font-size: clamp(2.5rem, 6vw, 3.6rem); }
   .contact-layout { grid-template-columns: 1fr .9fr; gap: 32px; }
 }
 @media (max-width: 640px) {
@@ -376,6 +439,11 @@ button, a, select { -webkit-tap-highlight-color: transparent; }
   .project-large { grid-column: auto; }
   .project-large .project-visual, .project-visual { min-height: 290px; }
   .project-large .project-stamp { font-size: 4rem; }
+  .offer-section { padding: 10px 0 42px; }
+  .offer-panel { gap: 27px; padding: 25px 21px; }
+  .offer-main h2 { font-size: clamp(2.45rem, 10vw, 3.3rem); }
+  .offer-description { font-size: .85rem; }
+  .offer-terms { padding: 20px; }
   .process-step { min-height: 130px; grid-template-columns: 40px 1fr 18px; gap: 12px; }
   .step-number { padding-top: 29px; }
   .contact-section { padding: 80px 0; }
