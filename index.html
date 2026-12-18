@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08070d">
+  <meta name="description" content="PIXORA Digital Studio crea experiencias digitales, sitios web e identidades visuales para marcas con visión.">
+  <meta property="og:title" content="PIXORA — Digital Studio">
+  <meta property="og:description" content="Diseño digital con intención. Sitios web, identidad visual y experiencias para marcas con visión.">
+  <meta property="og:type" content="website">
+  <title>PIXORA — Digital Studio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#inicio" aria-label="PIXORA — inicio">PIX<span>O</span>RA<span class="wordmark-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-i-aria="menuOpen" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+      <nav class="navigation" id="primary-nav" aria-label="Navegación principal" data-i-aria="navLabel">
+        <a href="#servicios" data-i="navServices">Servicios</a>
+        <a href="#proyectos" data-i="navProjects">Proyectos</a>
+        <a href="#proceso" data-i="navProcess">Proceso</a>
+        <a href="#contacto" data-i="navContact">Contacto</a>
+      </nav>
+      <label class="language-picker">
+        <span class="sr-only" id="language-label" data-i="languageLabel">Seleccionar idioma</span>
+        <span class="language-mark" aria-hidden="true">◎</span>
+        <select id="language" aria-labelledby="language-label">
+          <option value="es">ES</option>
+          <option value="en">EN</option>
+          <option value="pt">PT</option>
+          <option value="fr">FR</option>
+          <option value="de">DE</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span><span data-i="heroEyebrow">ESTUDIO DIGITAL INDEPENDIENTE</span></p>
+        <h1 data-i="heroTitle">Diseñamos lo que viene<span class="title-period">.</span></h1>
+        <p class="hero-description" data-i="heroDescription">Ideas con intención. Experiencias digitales hechas para marcas que quieren dejar huella.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contacto"><span data-i="heroCta">Hablemos de tu proyecto</span><span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#proyectos"><span data-i="heroSecondary">Explorar proyectos</span><span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta"><span data-i="heroMeta">ESTRATEGIA · DISEÑO · DESARROLLO</span><span>01 — 05</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-grid"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="art-core"></div>
+        <span class="art-label art-label-top">PX / 001</span>
+        <span class="art-label art-label-bottom">DIGITAL BY DESIGN</span>
+        <span class="art-cross cross-one">+</span>
+        <span class="art-cross cross-two">+</span>
+      </div>
+      <a class="scroll-cue" href="#servicios"><span class="scroll-line"></span><span data-i="scrollCue">DESLIZA PARA DESCUBRIR</span></a>
+    </section>
+
+    <section class="section container" id="servicios">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-index">01 /</span><span data-i="servicesEyebrow">LO QUE HACEMOS</span></p>
+        <h2 data-i="servicesTitle">Presencia digital,<br><span class="muted-heading">con propósito.</span></h2>
+        <p class="section-intro" data-i="servicesIntro">Un equipo creativo para dar forma a ideas ambiciosas, desde el primer boceto hasta el último detalle.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <span class="service-number">01</span><span class="service-icon" aria-hidden="true">↗</span>
+          <h3 data-i="serviceWebTitle">Diseño y desarrollo web</h3>
+          <p data-i="serviceWebText">Sitios rápidos, adaptables y cuidadosamente diseñados para contar la historia de tu marca.</p>
+          <span class="service-tag" data-i="serviceWebTag">WEBS · LANDING PAGES</span>
+        </article>
+        <article class="service-card">
+          <span class="service-number">02</span><span class="service-icon" aria-hidden="true">◈</span>
+          <h3 data-i="serviceBrandTitle">Identidad de marca</h3>
+          <p data-i="serviceBrandText">Sistemas visuales coherentes que expresan quién eres y te hacen reconocible.</p>
+          <span class="service-tag" data-i="serviceBrandTag">ESTRATEGIA · IDENTIDAD</span>
+        </article>
+        <article class="service-card">
+          <span class="service-number">03</span><span class="service-icon" aria-hidden="true">▧</span>
+          <h3 data-i="serviceVisualTitle">Diseño visual</h3>
+          <p data-i="serviceVisualText">Piezas gráficas, campañas y contenido visual con una dirección creativa clara.</p>
+          <span class="service-tag" data-i="serviceVisualTag">CAMPAÑAS · CONTENIDO</span>
+        </article>
+        <article class="service-card">
+          <span class="service-number">04</span><span class="service-icon" aria-hidden="true">⌘</span>
+          <h3 data-i="servicePortfolioTitle">Portafolios digitales</h3>
+          <p data-i="servicePortfolioText">Una presentación profesional de tus proyectos, capacidades y recorrido.</p>
+          <span class="service-tag" data-i="servicePortfolioTag">PORTAFOLIO · PERSONAL</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="proyectos">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow"><span class="section-index">02 /</span><span data-i="projectsEyebrow">EN EL TABLERO</span></p>
+            <h2 data-i="projectsTitle">Posibilidades<br><span class="muted-heading">en movimiento.</span></h2>
+          </div>
+          <p class="section-intro" data-i="projectsIntro">Conceptos originales para mostrar distintos caminos creativos. Son proyectos de muestra, no trabajos de clientes.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-large">
+            <div class="project-visual project-visual-one"><span class="project-stamp">NOVA<br>FORM</span><span class="project-orb"></span><span class="project-visual-caption">01 — BRAND / DIGITAL</span></div>
+            <div class="project-caption"><div><h3 data-i="projectOneTitle">Nova Form</h3><p data-i="projectOneText">Concepto de identidad para un estudio de bienestar.</p></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual project-visual-two"><span class="project-type">ATELIER<br><b>06</b></span><span class="project-ring"></span><span class="project-visual-caption">02 — WEB / EDITORIAL</span></div>
+            <div class="project-caption"><div><h3 data-i="projectTwoTitle">Atelier 06</h3><p data-i="projectTwoText">Dirección web para una marca de objetos de autor.</p></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-visual project-visual-three"><span class="project-signal">SIGNAL<br><span>STUDIO</span></span><span class="signal-line"></span><span class="project-visual-caption">03 — CAMPAIGN / VISUAL</span></div>
+            <div class="project-caption"><div><h3 data-i="projectThreeTitle">Signal Studio</h3><p data-i="projectThreeText">Exploración visual para una campaña cultural.</p></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+          </article>
+        </div>
+        <p class="project-disclaimer" data-i="projectDisclaimer">PIEZAS CONCEPTUALES · NO REPRESENTAN ENCARGOS NI CLIENTES REALES</p>
+      </div>
+    </section>
+
+    <section class="section container" id="proceso">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="section-index">03 /</span><span data-i="processEyebrow">EL PROCESO</span></p>
+        <h2 data-i="processTitle">Claro desde el<br><span class="muted-heading">primer mensaje.</span></h2>
+        <p class="section-intro" data-i="processIntro">Cada proyecto empieza con una conversación y una cotización a medida. Sin precios automáticos ni sorpresas.</p>
+      </div>
+      <div class="process-list">
+        <article class="process-step"><span class="step-number">01</span><div><h3 data-i="stepOneTitle">Nos cuentas</h3><p data-i="stepOneText">Comparte tu idea, tus objetivos y qué necesitas resolver.</p></div><span class="step-symbol" aria-hidden="true">↘</span></article>
+        <article class="process-step"><span class="step-number">02</span><div><h3 data-i="stepTwoTitle">Preparamos tu propuesta</h3><p data-i="stepTwoText">Revisamos el alcance y te enviamos una cotización personalizada, con tiempos y entregables.</p></div><span class="step-symbol" aria-hidden="true">↘</span></article>
+        <article class="process-step"><span class="step-number">03</span><div><h3 data-i="stepThreeTitle">Creamos en equipo</h3><p data-i="stepThreeText">Acordamos los detalles, desarrollamos el proyecto y coordinamos contigo cada etapa.</p></div><span class="step-symbol" aria-hidden="true">✳</span></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="section-index">04 /</span><span data-i="contactEyebrow">SIGUIENTE PASO</span></p>
+          <h2 data-i="contactTitle">Tu idea merece<br>un buen comienzo<span class="title-period">.</span></h2>
+          <p class="section-intro" data-i="contactIntro">Cuéntanos qué tienes en mente. Revisaremos los detalles y responderemos con una propuesta personalizada.</p>
+          <a class="email-link" href="mailto:demersoonm@gmail.com">demersoonm@gmail.com <span aria-hidden="true">↗</span></a>
+        </div>
+        <form class="quote-form" id="quote-form">
+          <p class="form-heading" data-i="formHeading">CUÉNTANOS UN POCO MÁS</p>
+          <label for="name" data-i="formNameLabel">Tu nombre</label>
+          <input id="name" name="name" type="text" autocomplete="name" required data-i-placeholder="formNamePlaceholder" placeholder="¿Cómo te llamas?">
+          <label for="email" data-i="formEmailLabel">Tu correo</label>
+          <input id="email" name="email" type="email" autocomplete="email" required data-i-placeholder="formEmailPlaceholder" placeholder="nombre@correo.com">
+          <label for="project-type" data-i="formProjectLabel">¿Qué necesitas?</label>
+          <select id="project-type" name="project" required>
+            <option value="" data-i="formProjectPlaceholder">Selecciona un servicio</option>
+            <option value="web" data-i="optionWeb">Diseño y desarrollo web</option>
+            <option value="brand" data-i="optionBrand">Identidad de marca</option>
+            <option value="visual" data-i="optionVisual">Diseño visual</option>
+            <option value="portfolio" data-i="optionPortfolio">Portafolio digital</option>
+            <option value="other" data-i="optionOther">Otro proyecto</option>
+          </select>
+          <label for="details" data-i="formDetailsLabel">Cuéntanos sobre tu proyecto</label>
+          <textarea id="details" name="details" rows="3" required data-i-placeholder="formDetailsPlaceholder" placeholder="Objetivos, ideas, fechas o cualquier detalle útil..."></textarea>
+          <button class="button button-primary form-submit" type="submit"><span data-i="formSubmit">Preparar mi solicitud</span><span aria-hidden="true">↗</span></button>
+          <p class="form-note" data-i="formNote">Se abrirá tu aplicación de correo con el mensaje listo para enviar.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark footer-wordmark" href="#inicio">PIX<span>O</span>RA<span class="wordmark-dot">.</span></a>
+      <p data-i="footerLine">Estudio digital independiente · Ideas hechas para durar.</p>
+      <span>© <span id="year"></span> PIXORA</span>
+    </div>
+  </footer>
+</body>
+</html>
