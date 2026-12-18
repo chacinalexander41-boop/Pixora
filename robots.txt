@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chacinalexander41-boop.github.io/Pixora/sitemap.xml
